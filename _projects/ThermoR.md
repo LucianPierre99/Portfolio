@@ -2,7 +2,7 @@
 layout: project
 title: ThermoR
 description: Thermodynamics project
-featured: false   # change to true to always show this project on your home page
+featured: true   # change to true to always show this project on your home page
 images:
   - /assets/images/thermo1.png
   - /assets/images/thermo2.png
