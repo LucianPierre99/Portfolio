@@ -4,7 +4,7 @@ title: fail
 description: Thermodynamics project
 technologies:
   - Autodesk Fusion
-featured: true   # change to true to always show this project on your home page
+featured: false   # change to true to always show this project on your home page
 images:
   - /assets/images/1.pdf
   - /assets/images/2.pdf

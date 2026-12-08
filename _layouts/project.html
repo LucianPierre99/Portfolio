@@ -15,7 +15,15 @@ layout: default
 
   {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
 
-  <img class="project-hero" src="{{ page.image | relative_url }}" alt="{{ page.imagealt }}">
+  <div class="project-gallery">
+  {% for image in page.images %}
+    <img
+      src="{{ image | relative_url }}"
+      alt="{{ page.imagealt }}"
+      class="project-gallery-image"
+      loading="lazy">
+  {% endfor %}
+  </div>
 
   {{ content }}
 

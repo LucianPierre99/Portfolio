@@ -7,3 +7,17 @@ $color_scheme: '{{ site.color_scheme }}';
 
 @import "custom";
 
+.project-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin: 30px 0;
+}
+
+.project-gallery-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
