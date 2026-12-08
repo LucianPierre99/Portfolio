@@ -12,5 +12,3 @@ images:
   - assets/images/thermo6.png
 imagealt: Pressure Calculations and Tables
 ---
-
-> 📄 **Example page.** 
