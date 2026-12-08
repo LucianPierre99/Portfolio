@@ -4,7 +4,6 @@ title: ThermoR
 description: Thermodynamics project
 featured: false   # change to true to always show this project on your home page
 images:
-images:
   - /assets/images/thermo1.png
   - /assets/images/thermo2.png
   - /assets/images/thermo3.png
