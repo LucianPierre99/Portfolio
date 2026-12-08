@@ -10,7 +10,7 @@ images:
   - assets/images/thermo4.png
   - assets/images/thermo5.png
   - assets/images/thermo6.png
-imagealt: Calculations and Tables
+imagealt: Pressure Calculations and Tables
 ---
 
 > 📄 **Example page.** 
