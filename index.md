@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I am an engineering student at Cornell University, planning to affiliate in mechanical engineering. I am considering a minor in aerospace as well, as I intend to pursue a career in space system design. I hope to both join a project team and intern this summer, allowing me to expand my real-world engineering experience and give me more insight into what I want to put into and get out of my career as an innovator.
